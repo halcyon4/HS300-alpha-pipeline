@@ -1,0 +1,19 @@
+
+# 虚拟环境
+.venv/
+
+# 密钥配置
+config.py
+.env
+
+# 数据文件（太大，不上传）
+data/
+results/*.csv
+*.duckdb
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
